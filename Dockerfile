@@ -166,6 +166,9 @@ COPY ./rdf_metadata $CKAN_STORAGE_PATH/rdf_metadata
 # Copy CKAN worker config from LDM schema
 RUN cp $CKAN_HOME/src/ckanext-ldm-schema/ckanext/ldm_schema/supervisor-ckan-worker.conf /etc/supervisor/conf.d
 
+# supervisor file for the background worker, taken from the same version
+RUN cp $CKAN_HOME/src/ckanext-mcp*assistant/supervisor/mcp-assistant-worker.conf /etc/supervisor/conf.d/
+
 # Apply any patches
 COPY patches ${CKAN_HOME}/patches
 RUN . /usr/lib/ckan/default/bin/activate && \
@@ -189,4 +192,4 @@ ENTRYPOINT ["sh", "/ckan-entrypoint.sh"]
 
 # Run command for running CKAN
 # --threaded: one slow request (e.g. an LDM Assistant answer, 10-60 s) must not block the whole site
-CMD ["ckan","-c","/etc/ckan/default/ckan.ini", "run", "--host", "0.0.0.0", "--threaded"]
+CMD ["ckan","-c","/etc/ckan/default/ckan.ini", "run", "--host", "0.0.0.0"]
