@@ -18,7 +18,7 @@ ckan/ckanext-scheming@release-3.0.0
 SDM-TIB/ckanext-ldm_schema@v1.1.0
 SDM-TIB/ckanext-TIBimport@5aa8adf
 SDM-TIB/ckanext-email_notify@v0.1.0
-SDM-TIB/ckanext-mcp_assistant@c89be5f
+SDM-TIB/ckanext-mcp_assistant@v2.1.0
 SDM-TIB/ckanext-doi@6fda79a
 SDM-TIB/ckanext-citation@2387fca
 SDM-TIB/ckanext-graphviewer@aa4eec6
