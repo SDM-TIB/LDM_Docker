@@ -3,7 +3,7 @@
 
 SDM-TIB/ckanext-cadviewer@82fd9ad
 SDM-TIB/ckanext-matomo@feature/opt-out
-SDM-TIB/ckanext-theme_ldm_tib@v2.0.0
+SDM-TIB/ckanext-theme_ldm_tib@v2.1.0
 ckan/ckanext-pdfview@0.0.7
 SDM-TIB/ckanext-falcon@2cb86e0
 SDM-TIB/ckanext-advancedstats@v0.7.0
