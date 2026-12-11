@@ -24,4 +24,4 @@ SDM-TIB/ckanext-citation@2387fca
 SDM-TIB/ckanext-graphviewer@aa4eec6
 SDM-TIB/ckanext-Code2NB@7a217a9
 SDM-TIB/ckanext-gitimport@5adb792
-
+SDM-TIB/ckanext-resourcesize@v0.1.0
