@@ -20,7 +20,7 @@ Federated queries Q1--Q5
 
 ## Effectiveness and Efficiency of the ***LDM Assistant***
 
-![Extracted Metadata](./figures/extracted_metadata.png)
+![Extracted Metadata](./figures/extrated_metadata.png)
 
 Field-wise F1-scores across eleven DCAT and ML-Schema properties (gold indicates best).
 
