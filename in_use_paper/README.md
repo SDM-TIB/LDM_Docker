@@ -14,13 +14,16 @@
 
 ## LDM Usage
 
-| ![Average time of visits](./figures/avg_time.png) | ![Visits in 2026](./figures/year_visit.png) |
+![Average time of visits](./figures/avg_time.png)
+![Visits in 2026](./figures/year_visit.png) 
+
+Average time global users visit the LDM and all the visits in 2026.
 
 ## Federated Query Performance
 
 ![Federated Query Performance](./figures/query_execution_time.png)
 
-Federated queries Q1--Q5
+Federated queries Q1--Q5. The used queries are available [here](https://github.com/SDM-TIB/LDM_Docker/tree/main/in_use_paper/federated_queries).
 
 ## Effectiveness and Efficiency of the ***LDM Assistant***
 
