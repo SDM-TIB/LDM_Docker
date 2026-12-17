@@ -8,7 +8,6 @@ Dataset sources often describe the same subject area in different ways. Metadata
 
 This project focuses on the **subject-area** metadata field. Subject-area values were cleaned and preprocessed before the evaluation.
 
-![LDM Semantic Annotator workflow: heterogeneous subject-area metadata is mapped to a standardized taxonomy](images/lifecycle.png)
 
 ## Method
 
