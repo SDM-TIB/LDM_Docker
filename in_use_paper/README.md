@@ -8,7 +8,7 @@
 
 ## LDM Architecture
 
-![LDM Architecture](./figures/ldm_architecture)
+![LDM Architecture](./figures/ldm_architecture.png)
 
 **The LDM Architecture.** Operationalization of $SE=(A,D,K,S,M,I)$ and lifecycles $L_1$--$L_5$ across four layers and twelve services serving seven research communities.
 
