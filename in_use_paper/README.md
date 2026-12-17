@@ -20,6 +20,15 @@ Federated queries Q1--Q5
 
 ## Effectiveness and Efficiency of the ***LDM Assistant***
 
-| Figure 1: Field-wise F1-scores across eleven DCAT and ML-Schema properties (gold indicates best). | Figure 2: Overall precision, recall, and F1-score. | Figure 3:  Average inference time per paper in seconds. |
-| :---: | :---: | :---: |
-| ![Extracted Metadata](./figures/01_metadata_field_heatmap.pdf) | ![Effectiveness](./figures/02_overall_performance_dotplot.pdf) | ![Efficiency](./figures/03_inference_time_barplot.pdf) |
+![Extracted Metadata](./figures/01_metadata_field_heatmap.pdf)
+
+Field-wise F1-scores across eleven DCAT and ML-Schema properties (gold indicates best).
+
+![Effectiveness](./figures/02_overall_performance_dotplot.pdf)
+
+Overall precision, recall, and F1-score.
+
+![Efficiency](./figures/03_inference_time_barplot.pdf)
+
+Average inference time per paper in seconds.
+
