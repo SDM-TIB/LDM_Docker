@@ -19,13 +19,10 @@
 
 Average time global users visit the LDM and all the visits in 2026.
 
-## Federated Query Performance
 
-![Federated Query Performance](./figures/query_execution_time.png)
+## L2 - Metadata Extraction from Publications
 
-Federated queries Q1--Q5. The used queries are available [here](https://github.com/SDM-TIB/LDM_Docker/tree/main/in_use_paper/federated_queries).
-
-## Effectiveness and Efficiency of the ***LDM Assistant***
+### Effectiveness and Efficiency of the ***LDM Assistant***
 
 ![Extracted Metadata](./figures/extrated_metadata.png)
 
@@ -39,3 +36,12 @@ Overall precision, recall, and F1-score.
 
 Average inference time per paper in seconds.
 
+***LDM Assistant*** can be found [here](https://github.com/SDM-TIB/TIB-LDM-Assistant/tree/main).
+
+## L3 - Dataset Discovery and Exploration
+
+### Federated Query Performance
+
+![Federated Query Performance](./figures/query_execution_time.png)
+
+Federated queries Q1--Q5. The used queries are available [here](https://github.com/SDM-TIB/LDM_Docker/tree/main/in_use_paper/L3_Dataset_Discovery_and_Exploration).
