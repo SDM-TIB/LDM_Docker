@@ -1,0 +1,138 @@
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix datacite: <http://purl.org/spar/datacite/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix vcard: <http://www.w3.org/2006/vcard/ns#> .
+@prefix ldm: <https://research.tib.eu/ldm/> .
+@prefix datacite: <http://purl.org/spar/datacite/> .
+
+ldm:DatasetsShape a sh:NodeShape;
+	sh:targetClass dcat:Dataset;
+	sh:property [
+		sh:path dct:title;
+		sh:minCount 1 ;
+        sh:maxCount 1
+	];
+	sh:property [
+		sh:path dct:identifier;
+		sh:minCount 1 ;
+        sh:maxCount 1
+	];
+	sh:property [
+		sh:path dct:publisher;
+		sh:minCount 1 ;
+        sh:maxCount 1
+	];
+	sh:property [
+		sh:path dct:description;
+        sh:maxCount 1
+	];
+	sh:propety [
+		sh:path dct:creator;
+		sh:minCount 1 
+	];
+	sh:property [
+		sh:path dcterms:source;
+        sh:maxCount 2
+	];
+	sh:propety [
+		sh:path dct:license;
+		sh:maxCount 1 
+	];
+	sh:propety [
+		sh:path foaf:page;
+		sh:maxCount 1 
+	];
+	sh:property [
+		sh:path datacite:isDescribedBy;
+        sh:maxCount 2
+	];
+	sh:propety [
+		sh:path dct:issued;
+		sh:minCount 1 ;
+        sh:maxCount 1
+	];
+	sh:property [
+		sh:path dct:modified;
+		sh:minCount 1 ;
+        sh:maxCount 1
+	].
+
+ldm:DistributionShape a sh:NodeShape;
+	sh:targetClass dcat:Distribution;
+	sh:property [
+		sh:path dct:title;
+		sh:minCount 1 ;
+        sh:maxCount 1
+	];
+	sh:property [
+		sh:path dct:description;
+        sh:maxCount 1
+	];
+	sh:property [
+		sh:path dcat:accessURL;
+        sh:maxCount 1
+	];
+	sh:property [
+		sh:path dcat:downloadURL;
+        sh:maxCount 1
+	];
+	sh:propety [
+		sh:path dct:issued;
+		sh:minCount 1 ;
+        sh:maxCount 1
+	];
+	sh:property [
+		sh:path dct:modified;
+		sh:minCount 1 ;
+        sh:maxCount 1
+	].
+
+
+ldm:AuthorShape a sh:NodeShape;
+	sh:targetClass pro:Author;
+	sh:property [
+		sh:path rdfs:label;
+		sh:minCount 1 ;
+        sh:maxCount 1 
+	];
+	sh:property [
+		sh:path pro:authorOf;
+		sh:minCount 1 
+	].
+
+ldm:OrganizationShape a sh:NodeShape;
+	sh:targetClass vcard:Organization;
+	sh:property [
+		sh:path dct:title;
+		sh:minCount 1 ;
+        sh:maxCount 1
+	];
+	sh:property [
+		sh:path rdfs:label;
+		sh:minCount 1 ;
+        sh:maxCount 1 
+	].
+	sh:property [
+		sh:path dcat:landingPage;
+		sh:minCount 1 ;
+        sh:maxCount 1 
+	].
+
+ldm:ConceptShape a sh:NodeShape;
+	sh:targetClass skos:Concept;
+	sh:property [
+		sh:path rdfs:label;
+		sh:minCount 1 ;
+        sh:maxCount 1 
+	];
+	sh:property [
+		sh:path owl:sameAs;
+		sh:maxCount 2 ;
+	].
