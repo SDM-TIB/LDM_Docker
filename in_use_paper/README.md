@@ -12,6 +12,10 @@
 
 **The LDM Architecture.** Operationalization of $SE=(A,D,K,S,M,I)$ and lifecycles $L_1$--$L_5$ across four layers and twelve services serving seven research communities.
 
+## LDM Usage
+
+| ![Average time of visits](./figures/avg_time.png) | ![Visits in 2026](./figures/year_visit.png) |
+
 ## Federated Query Performance
 
 ![Federated Query Performance](./figures/query_execution_time.png)
